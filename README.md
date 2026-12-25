@@ -146,7 +146,29 @@ hashes.forEach {
 * Compose BOM 2026.08.00
 * Compile SDK 37
 * Android Gradle Plugin 9.4.0
+## ❤️ Support This Project
 
+**[Library Name]** is an independently developed open-source project. Every improvement takes time and effort, from design and implementation to testing, documentation, and maintenance.
+
+If you find this library useful in your projects, please consider supporting its continued development.
+
+Your sponsorship helps me dedicate more time to:
+
+- Developing new features and improvements.
+- Maintaining compatibility with the latest Android and Kotlin releases.
+- Fixing bugs and improving stability.
+- Maintaining compatibility with related frameworks and dependencies.
+- Improving documentation and developer experience.
+
+Every contribution, no matter the size, is genuinely appreciated and makes a difference in keeping this project active and growing.
+
+If you would like to support my work, you can do so here:
+
+**[☕ Support Development](https://reymit.ir/donationmehdi)**
+
+Thank you for using this library and supporting independent open-source development!
+
+**Mehdi Sekoba**
 ## 📄 License
 
 ```text
